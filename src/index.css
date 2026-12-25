@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+nav {
+  background-color: #243b55;
+  color: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h2 {
+  font-size: 24px;
+}
+
+nav div {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #a9c7e8;
+}
+
+.home,
+.about,
+.new-post,
+.post-detail,
+.not-found {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 15px;
+  color: #243b55;
+}
+
+.post-list {
+  margin-top: 25px;
+  display: grid;
+  gap: 20px;
+}
+
+.post-card {
+  background-color: white;
+  padding: 22px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.post-card h3 {
+  color: #243b55;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+}
+
+.new-post form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+button {
+  padding: 12px;
+  background-color: #243b55;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #385779;
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav div {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .home,
+  .about,
+  .new-post,
+  .post-detail,
+  .not-found {
+    margin: 20px auto;
+    padding: 15px;
+  }
+}
+
+/* Post Detail Page */
+.post-detail {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* New Post Form */
+.new-post form label {
+  font-weight: bold;
+}
+
+.new-post form button {
+  margin-top: 10px;
+}
+
+/* About Page */
+.about p {
+  margin-bottom: 15px;
+}
+
+/* Not Found Page */
+.not-found {
+  text-align: center;
+}
+
+.not-found a {
+  color: #243b55;
+  font-weight: bold;
+}
+
+/* Error messages */
+.new-post form p {
+  color: red;
+}
