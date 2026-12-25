@@ -32,4 +32,6 @@ https://jsonplaceholder.typicode.com/posts
 2. Open the project folder.
 3. Run npm install.
 4. Run npm run dev.
+   ## url link
+myblog-react-4wfiq0367-dagi22.vercel.app
 
